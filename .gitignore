@@ -205,3 +205,17 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# 환경변수
+.env
+
+# 데이터 원본 (용량 큼)
+data/raw/*
+data/cache/*
+!data/raw/.gitkeep
+!data/cache/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,5 @@
+anthropic
+yfinance
+httpx
+python-dotenv
+schedule
